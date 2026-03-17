@@ -40,10 +40,3 @@ O script segue a seguinte hierarquia para garantir a eficiência das redes:
 
 3. **Execução:**
    - Execute as células do notebook. Os arquivos finais aparecerão na barra lateral de arquivos do Colab, prontos para download.
-
-## 📊 Estrutura do Repositório
-
-```text
-├── smart_url_cleaner.py  # Script principal de processamento
-├── README.md             # Documentação do projeto
-└── .gitignore            # Arquivos ignorados (ex: arquivos gerados)
